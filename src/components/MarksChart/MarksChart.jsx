@@ -9,8 +9,6 @@ const MarksChart = ({marksPromise}) => {
     const marksChartData = marksData.map(studentData=>{
         const student = {
             id: studentData.id 
-            name: studentData.name
-            physics: studentData.marks.physics
         }
         return student
     })
